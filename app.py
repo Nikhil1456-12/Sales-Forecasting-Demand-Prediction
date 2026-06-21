@@ -244,7 +244,7 @@ if is_dark:
         </style>
     """, unsafe_allow_html=True)
     plotly_template = "plotly_dark"
-    color_scale = px.colors.sequential.Cyan_dark
+    color_scale = px.colors.sequential.Darkmint
     primary_color = "#06b6d4"
     secondary_color = "#8b5cf6"
 else:
